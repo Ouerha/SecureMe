@@ -1,0 +1,11 @@
+C:\Users\MSI\Desktop\SECURE-ME\SecureMe.Core\bin\Debug\net8.0\SecureMe.Core.deps.json
+C:\Users\MSI\Desktop\SECURE-ME\SecureMe.Core\bin\Debug\net8.0\SecureMe.Core.dll
+C:\Users\MSI\Desktop\SECURE-ME\SecureMe.Core\bin\Debug\net8.0\SecureMe.Core.pdb
+C:\Users\MSI\Desktop\SECURE-ME\SecureMe.Core\obj\Debug\net8.0\SecureMe.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI\Desktop\SECURE-ME\SecureMe.Core\obj\Debug\net8.0\SecureMe.Core.AssemblyInfoInputs.cache
+C:\Users\MSI\Desktop\SECURE-ME\SecureMe.Core\obj\Debug\net8.0\SecureMe.Core.AssemblyInfo.cs
+C:\Users\MSI\Desktop\SECURE-ME\SecureMe.Core\obj\Debug\net8.0\SecureMe.Core.csproj.CoreCompileInputs.cache
+C:\Users\MSI\Desktop\SECURE-ME\SecureMe.Core\obj\Debug\net8.0\SecureMe.Core.dll
+C:\Users\MSI\Desktop\SECURE-ME\SecureMe.Core\obj\Debug\net8.0\refint\SecureMe.Core.dll
+C:\Users\MSI\Desktop\SECURE-ME\SecureMe.Core\obj\Debug\net8.0\SecureMe.Core.pdb
+C:\Users\MSI\Desktop\SECURE-ME\SecureMe.Core\obj\Debug\net8.0\ref\SecureMe.Core.dll
